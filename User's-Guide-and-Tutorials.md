@@ -13,6 +13,9 @@
 
     serena.rosignoli@uniroma1.it
 
+
+    alessandro.paiardini@uniroma1.it
+
 ## 3. Configuration 
 
 DockingPie, at the current and first release, integrates four different docking programs: RxDock [2], Vina [3], Smina [4] and ADFR [5]; several chemo-informatics python modules (i.e. AutoDockTools [6], Openbabel [7], sPyRMSD [8]) and other external tools like sdsorter [9]. 
