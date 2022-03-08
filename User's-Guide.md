@@ -26,10 +26,10 @@ DockingPie has been thought of as being completely interactive with PyMOL, there
 
 The generation process eventually includes:
 
-- protonation (Receptors and Ligands)
-- handling of non-standard residues (Receptors)
-- handling of water molecules (Receptors) 
-- setting of active torsion (Ligands)
+* protonation (Receptors and Ligands)
+* handling of non-standard residues (Receptors)
+* handling of water molecules (Receptors) 
+* setting of active torsion (Ligands)
 
 ### 4.2 Grid Settings
 
