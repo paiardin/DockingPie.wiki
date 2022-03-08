@@ -1,3 +1,7 @@
+## Download 
+
+Here you can download the PDF version with images: -- link al sito -- 
+
 ## 1. Introduction 
 
 ## 2. Installation 
