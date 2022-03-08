@@ -96,11 +96,11 @@ The result file is parsed by DockingPie and the main information is visualized i
 
 The DATA ANALYSIS tab is the meeting point between RxDock, Vina, Smina and ADFR. After having carried out at least two docking runs with different docking programs, from within the DATA ANALYSIS tab, a ‘Consensus Scoring’ (CS) analysis can be run as follow:
 
-• Check the runs on which the CS analysis will be performed.  
-• By clicking the Consensus Scoring button a window to set up the parameters will be opened. 
-• If Filter by RMSD is checked, the results are paired according to an RMSD threshold chosen by the user in the RMSD threshold box.
-• Consensus Score box is used to choose which type of score to apply 
-• Poses threshold box to set on which range of poses to carry out the analysis. 
+* Check the runs on which the CS analysis will be performed.  
+* By clicking the Consensus Scoring button a window to set up the parameters will be opened. 
+* If Filter by RMSD is checked, the results are paired according to an RMSD threshold chosen by the user in the RMSD threshold box.
+* Consensus Score box is used to choose which type of score to apply 
+* Poses threshold box to set on which range of poses to carry out the analysis. 
 
 ## Further Information 
 
@@ -115,13 +115,13 @@ Here is a list of the platforms on which we have tested DockingPie 1.0. We have 
 
 If you encounter a bug when using DockingPie , don’t hesitate to email us at: serena.rosignoli@uniroma1.it. In order to help us to recreate the problem (and to fix it more easily), a list of useful things which you should to include in the email are:
 
-• Information about your PyMOL version, DockingPie version and operating system.
+* Information about your PyMOL version, DockingPie version and operating system.
 
-• If you are able to open DockingPie, in the Configuration tab of its main window and press the Show Details… button on the about window. This will display a box containing useful information on your DockingPie/PyMOL setup. Please make sure to attach the text displayed in that box to the email, it will greatly facilitate us in order to recreate the bug.
+* If you are able to open DockingPie, in the Configuration tab of its main window and press the Show Details… button on the about window. This will display a box containing useful information on your DockingPie/PyMOL setup. Please make sure to attach the text displayed in that box to the email, it will greatly facilitate us in order to recreate the bug.
 
-• If you are able to run DockingPie and encounter some problem when you are using some of its functionalities, it would be really useful to us to know the input data were using, and much more information as possible about the steps carried out. 
+* If you are able to run DockingPie and encounter some problem when you are using some of its functionalities, it would be really useful to us to know the input data were using, and much more information as possible about the steps carried out. 
 
-• You may also signal the bug by opening an issue on the DockingPie GitHub repository.
+* You may also signal the bug by opening an issue on the DockingPie GitHub repository.
 
 ### 5.4 Contribute to the DockingPie development 
 
