@@ -4,10 +4,9 @@
 ## Website: http://schubert.bio.uniroma1.it
 ## GitHub repository: https://github.com/paiardin/DockingPie
 
-## Copyright:
+## Copyright 2022-ongoing: Serena Rosignoli (<sup>1</sup>), Alessandro Paiardini (<sup>1</sup>)
 
-2022-ongoing: Serena Rosignoli, Alessandro Paiardini
-Department of Biochemical Sciences “A. Rossi Fanelli”, Sapienza University of Rome, Italy
+(<sup>1</sup>) *Department of Biochemical Sciences “A. Rossi Fanelli”, Sapienza University of Rome, Italy*
 
 ## Contacts
 
