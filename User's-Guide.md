@@ -9,14 +9,14 @@ Here you can download the PDF version with images: -- link al sito --
 
 ## 3. Configuration 
 
-DockingPie, at the current and first release, integrates four different docking programs: RxDock [2], Vina [3], Smina [4] and ADFR [5]; several chemo-informatics python modules (i.e. AutoDockTools [6], Openbabel [7], sPyRMSD [8]) and other external tools like sdsorter [9]. 
+DockingPie, at the current and first release, integrates four different docking programs: **RxDock** [2], **Vina** [3], **Smina** [4] and **ADFR** [5]; several chemo-informatics python modules (i.e. AutoDockTools [6], Openbabel [7], sPyRMSD [8]) and other external tools like sdsorter [9]. 
 The CONFIGURATION tab provides an easy way for the installation of the needed tools from within the plugin in two steps, as reported next. 
 
 1. Configure external tools: 
-CONFIGURATION tab → Configure → Start Download → Finish Download
+CONFIGURATION tab → *Configure* → *Start Download* → *Finish Download*
 
 2. Install external tools:
-If the needed tools are not currently installed on the user’s machine, the Install button is enabled and it can be used to install the external components as follows. RxDock, Openbabel and sPyRMSD are installed in the PyMOL Conda Environment [10]. Vina, Smina and sdsorter executable are directly provided; the installation checks and, if possible, enables user permissions. Although DockingPie is cross-platform, RxDock and Smina are, by their own, not distributed for their usage on Windows.  
+If the needed tools are not currently installed on the user’s machine, the *Install* button is enabled and it can be used to install the external components as follows. RxDock, Openbabel and sPyRMSD are installed in the PyMOL Conda Environment [10]. Vina, Smina and sdsorter executable are directly provided; the installation checks and, if possible, enables user permissions. Although DockingPie is cross-platform, RxDock and Smina are, by their own, not distributed for their usage on Windows.  
 
 ## 4. Workflow
 
@@ -26,7 +26,7 @@ The next sections provide an introduction to the conceptualization and usage of 
 
 ### 4.1 Receptors and Ligands: import and generation of input files
 
-DockingPie has been thought of as being completely interactive with PyMOL, therefore the input files must be at first loaded in PyMOL and then imported in the plugin, making use of the Import from PyMOL button provided both in the Receptors and Ligands tabs. All file formats that are supported by PyMOL can be used. Each imported file is stored in the left side of the tab. It remains stored with its starting features, working as an input for the generation of the file adapted for docking purposes. 
+DockingPie has been thought for being completely interactive with PyMOL, therefore the input files must be at first loaded in PyMOL and then imported in the plugin, making use of the *Import from PyMOL* button provided both in the Receptors and Ligands tabs. All file formats that are supported by PyMOL can be used. Each imported file is stored in the left side of the tab. It remains stored with its starting features, working as an input for the generation of the file adapted for docking purposes. 
 
 The generation process eventually includes:
 
@@ -47,15 +47,15 @@ RxDock has two different algorithms for the creation of the grid, which are here
 
 * ‘two spheres method’ expects only coordinates as input, which can be directly written in the input boxes or extracted from a specific object imported from PyMOL. Furthermore, when using the latter method described, the coordinates can be moved and other parameters can be easily set from within the tab (i.e. Radius, Small Sphere and Large Sphere). 
 
-Alternatively, a pre-computed grid can be externally imported in the plugin: Open from file button 
+Alternatively, a pre-computed grid can be externally imported in the plugin: *Open from file* button 
 
-With the Generate Cavity button, the grid is generated and directly visualized in PyMOL. 
+With the *Generate Cavity* button, the grid is generated and directly visualized in PyMOL. 
 
 #### 4.2.2 Vina, Smina and ADFR Grid Settings Tab 
 
 Vina, Smina and ADFR expect as input the coordinates of the center and the dimensions of the search space, which can be directly written in the input boxes or extracted from a specific object imported from PyMOL. 
  
-Additionally, Smina and ADFR, support the possibility to use a chemical object as a reference for the generation of the grid around it. Indeed, by clicking the Use as a Reference button, the imported Ligand is set directly in the Docking Tab, ready to be used. 
+Additionally, Smina and ADFR, support the possibility to use a chemical object as a reference for the generation of the grid around it. Indeed, by clicking the *Use as a Reference* button, the imported Ligand is set directly in the Docking Tab, ready to be used. 
 
 ### 4.3 Docking Tab
 
@@ -67,19 +67,21 @@ To facilitate the running of multiple docking processes, DockingPie implements t
 
 * ‘Custom’: this protocol allows to set up several different Docking Scenarios. By running the process, each created Scenario is run one after the other. 
 
+
 #### 4.3.1 Docking Tab: RxDock setup of pharmacophoric restrains
 
 RxDock supports the possibility to assign pharmacophoric restraints to certain selected atoms of the molecule of interest (see ref).
 In the Docking tab of RxDock, the plugin provides two ways for selecting to which atom assign some restraints:
 
-* Open From File : open a file in which are reported the pharmacophoric restraints to be assigned in the proper file format. 
+* *Open From File* : open a file in which are reported the pharmacophoric restraints to be assigned in the proper file format. 
 
-* Set Manually: by clicking this button, from the Advanced Options window the user can import an atomic selection, previously made in PyMOL, and set the ‘Tolerance Radius’ and ‘Restrain Type’ values. It is then sufficient to click on Set button to setup the restraints (the plugin will automatically calculate the coordinates of the provided atomic selection). 
+* *Set Manually* : by clicking this button, from the Advanced Options window the user can import an atomic selection, previously made in PyMOL, and set the ‘Tolerance Radius’ and ‘Restrain Type’ values. It is then sufficient to click on *Set* button to setup the restraints (the plugin will automatically calculate the coordinates of the provided atomic selection). 
+
 
 #### 4.3.2 Docking Tab: Smina, Vina and ADFR setup of flexible side chains 
 
 The possibility to assign flexibility to certain side chains of the Receptor, which is supported by Smina, Vina and ADFR, has been implemented in the plugin. 
-By checking Use Flex, a line for editing is visualized, where to write the side chains of interest as follow: “Chain:ResiduenamePosition” (A:ARG220, A:LYS210)
+By checking *Use Flex*, a line for editing is visualized, where to write the side chains of interest as follow: “Chain:ResiduenamePosition” (e.g. **A:ARG220, A:LYS210**)
 
 n.b.: be aware of the fact that the usage of this protocol is computationally expensive, thus it is strongly suggested to avoid the assignment of the flexibility to numerous side chains (e.g. more than 4) and to control that the grid is big enough to comprise all the side chains of interest. 
 
@@ -90,19 +92,19 @@ Each run is named as follow: “Run_” + number of the runs_ + name of the dock
 
 The result file is parsed by DockingPie and the main information is visualized in a table. By double-clicking on the table, the specific docked pose is visualized. 
 
-* Calculate RMSD: by clicking the Calculate RMSD button, a new window is opened, where the user can choose which molecule (necessarily loaded in PyMOL workspace) to compare with the docking results.
+* Calculate RMSD: by clicking the *Calculate RMSD* button, a new window is opened, where the user can choose which molecule (necessarily loaded in PyMOL workspace) to compare with the docking results.
  
-* Affinity/Score vs RMSD scatter plot: once the RMSD is computed, a plot to compare the Affinity and RMSD values can be visualized by clicking the Plot button. 
+* Affinity/Score vs RMSD scatter plot: once the RMSD is computed, a plot to compare the Affinity and RMSD values can be visualized by clicking the *Plot* button. 
 
-* All runs affinity plot: the Plot All button shows the values of affinity for each run that has been carried out with the same docking program. 
+* All runs affinity plot: the *Plot All* button shows the values of affinity for each run that has been carried out with the same docking program. 
 
 ### 4.5 DATA ANALYSIS Tab 
 
 The DATA ANALYSIS tab is the meeting point between RxDock, Vina, Smina and ADFR. After having carried out at least two docking runs with different docking programs, from within the DATA ANALYSIS tab, a ‘Consensus Scoring’ (CS) analysis can be run as follow:
 
 * Check the runs on which the CS analysis will be performed.  
-* By clicking the Consensus Scoring button a window to set up the parameters will be opened. 
-* If Filter by RMSD is checked, the results are paired according to an RMSD threshold chosen by the user in the RMSD threshold box.
+* By clicking the *Consensus Scoring* button a window to set up the parameters will be opened. 
+* If *Filter by RMSD* is checked, the results are paired according to an RMSD threshold chosen by the user in the RMSD threshold box.
 * Consensus Score box is used to choose which type of score to apply 
 * Poses threshold box to set on which range of poses to carry out the analysis. 
 
