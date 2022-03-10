@@ -57,3 +57,32 @@ OR
 * Ligands tab → check All → Generate Ligand → select “01_obj01_Smina” and “02_obj02_Smina” → Set 
 * Grid settings tab → Import Objects from PyMOL → Selection: “obj01” → Use as a Reference → Set in Docking Tab 
 * Docking Tab → ALLvsALL → Receptors: “01_1bdq_Smina” and “02_1hvr_Smina” → Ligands: “02_obj02_Smina” and “01_obj01_Smina” → Poses: 10 → Run Docking
+
+
+# Consensus Docking
+
+### Video Tutorial on Youtube: 
+
+[![video tutorial](https://user-images.githubusercontent.com/68196372/157636104-d00fb184-ac99-4a86-8529-6494a10c07b0.png)](https://www.youtube.com/watch?v=KlzilxrTaz4 "Click to see it on YouTube")
+
+
+### Steps:
+
+* [PyMOL workspace] - File - Open 
+* Vina Tab → Receptors Tab → Import from PyMOL → check “3UO4” → Import 
+* Receptors tab → check All → Generate receptor → select “01_3uo4_Vina” → Set 
+* Ligands tab → Import from PyMOL → check All → Import 
+* Ligands tab → check All → Generate Ligand → select “01_obj01_Vina” and “02_obj02_Vina” → Set 
+* Grid settings tab → Import Objects from PyMOL → Selection: “obj01” → X = 4; Y = 4; Z = 4 → Set in Docking Tab 
+* Docking Tab → ALLvsALL → Receptors: “01_3uo4_Vina” → Ligands: “02_obj02_Vina” and “01_obj01_Vina” → Poses: 10 → Run Docking
+
+* Smina Tab → Receptors Tab → Import from PyMOL → check “3uo4” → Import 
+* Receptors tab → check All → Generate receptor → select “01_3uo4_Smina” → Set 
+* Ligands tab → Import from PyMOL → check All → Import 
+* Ligands tab → check All → Generate Ligand → select “01_obj01_Smina” and “02_obj02_Smina” → Set 
+* Grid settings tab → Import Objects from PyMOL → Selection: “obj01” → Use as a Reference → Set in Docking Tab 
+* Docking Tab → ALLvsALL → Receptors: “01_3uo4_Vina” → Ligands: “02_obj02_Vina” and “01_obj01_Vina” → Poses: 10 → Run Docking
+
+* DATA ANALYSIS → Consensus Scoring → Consensus Score: “Average of Auto-Scaled Scores” → Start
+* DATA ANALYSIS → Consensus Scoring → check Filter by RMSD 
+* Consensus Matrix Window → change RMSD threshold by moving the slider → Update Consensus Table 
