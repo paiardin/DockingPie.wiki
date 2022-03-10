@@ -5,7 +5,7 @@ How to redock ADP in Aurora-A with RxDock.
 
 ### Video Tutorial on Youtube: 
 
-[![prova](https://user-images.githubusercontent.com/68196372/157300175-6fabfd9b-e471-40c7-9a11-45af316c113a.png)](https://www.youtube.com/watch?v=KlzilxrTaz4 "Click to see it on YouTube")
+[![video tutorial](https://user-images.githubusercontent.com/68196372/157300175-6fabfd9b-e471-40c7-9a11-45af316c113a.png)](https://www.youtube.com/watch?v=KlzilxrTaz4 "Click to see it on YouTube")
 
 
 ### Steps:
@@ -28,3 +28,32 @@ How to redock ADP in Aurora-A with RxDock.
 
 
 
+# Cross Docking 
+
+Docking of .
+
+
+### Video Tutorial on Youtube: 
+
+[![video tutorial](https://user-images.githubusercontent.com/68196372/157636104-d00fb184-ac99-4a86-8529-6494a10c07b0.png)](https://www.youtube.com/watch?v=KlzilxrTaz4 "Click to see it on YouTube")
+
+
+### Steps:
+
+  * Download tests folder [here](link to tests folder) 
+  * [PyMOL workspace] - File - Open ... → Open all files in the directory "/tests/cross-docking_HIV/".
+
+OR 
+
+  * [PyMOL workspace] → File → Get PDB → Type "1hvr" and "1bdq"
+  * [PyMOL workspace] → Extract the co-crystallized ligands as objects "obj01" and "obj01"
+
+#
+
+* Smina Tab 
+* Receptors tab → Import from PyMOL → check All → Import 
+* Receptors tab → check All → Generate receptor → select “01_1bdq_Smina” and “02_1hvr_Smina” → Set 
+* Ligands tab → Import from PyMOL → check All V Import 
+* Ligands tab → check All → Generate Ligand → select “01_obj01_Smina” and “02_obj02_Smina” → Set 
+* Grid settings tab → Import Objects from PyMOL → Selection: “obj01” → Use as a Reference → Set in Docking Tab 
+* Docking Tab → ALLvsALL → Receptors: “01_1bdq_Smina” and “02_1hvr_Smina” → Ligands: “02_obj02_Smina” and “01_obj01_Smina” → Poses: 10 → Run Docking
