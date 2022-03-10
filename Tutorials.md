@@ -76,12 +76,16 @@ OR
 * Grid settings tab → Import Objects from PyMOL → Selection: “obj01” → X = 4; Y = 4; Z = 4 → Set in Docking Tab 
 * Docking Tab → ALLvsALL → Receptors: “01_3uo4_Vina” → Ligands: “02_obj02_Vina” and “01_obj01_Vina” → Poses: 10 → Run Docking
 
+#
+
 * Smina Tab → Receptors Tab → Import from PyMOL → check “3uo4” → Import 
 * Receptors tab → check All → Generate receptor → select “01_3uo4_Smina” → Set 
 * Ligands tab → Import from PyMOL → check All → Import 
 * Ligands tab → check All → Generate Ligand → select “01_obj01_Smina” and “02_obj02_Smina” → Set 
 * Grid settings tab → Import Objects from PyMOL → Selection: “obj01” → Use as a Reference → Set in Docking Tab 
 * Docking Tab → ALLvsALL → Receptors: “01_3uo4_Vina” → Ligands: “02_obj02_Vina” and “01_obj01_Vina” → Poses: 10 → Run Docking
+
+#
 
 * DATA ANALYSIS → Consensus Scoring → Consensus Score: “Average of Auto-Scaled Scores” → Start
 * DATA ANALYSIS → Consensus Scoring → check Filter by RMSD 
