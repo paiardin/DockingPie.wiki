@@ -30,7 +30,7 @@ How to redock ADP in Aurora-A with RxDock.
 
 # Cross Docking 
 
-Docking of .
+Docking of two inhibitors in two different crystal structures of HIV-1 protease ("1BDR" and "1BDQ").
 
 
 ### Video Tutorial on Youtube: 
