@@ -1,5 +1,6 @@
 # Welcome to DockingPie wiki!
 
+![immagine](https://user-images.githubusercontent.com/68196372/158362783-83b61487-fa36-4ded-84aa-4316f500b057.png)
 
 ## Website: http://schubert.bio.uniroma1.it
 ## GitHub repository: https://github.com/paiardin/DockingPie
