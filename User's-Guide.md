@@ -1,4 +1,4 @@
-## Download 
+## Download User's Guide
 
 Here you can download the PDF version with images: -- link al sito -- 
 
