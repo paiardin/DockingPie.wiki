@@ -5,6 +5,15 @@ Here you can download the PDF version with images: -- link al sito --
 ## 1. Introduction 
 
 ## 2. Installation 
+ 
+DockingPie is installed, as any other PyMOL [1] plugin, via the PyMOL plugin manager:
+
+* First download the latest version of the plugin ZIP file [here](https://github.com/paiardin/DockingPie/archive/refs/heads/main.zip  "DockingPie plugin ZIP file direct download") 
+
+* Launch PyMOL and use the *Plugin* → *Plugin Manager* command from the main menu of PyMOL. The plugin manager window of PyMOL will open.
+
+* Click on *Install New Plugin* and press the *Choose File…* button. Select the **DockingPie ZIP file** which you have downloaded before. 
+You will be asked to give the path of the directory in which to install the plugin files. Just select the default option if you are unsure about what to do (the location of the plugin files does not make any difference when running the plugin).
 
 
 ## 3. Configuration 
