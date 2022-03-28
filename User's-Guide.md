@@ -133,7 +133,8 @@ The DATA ANALYSIS tab is the meeting point between RxDock, Vina, Smina and ADFR.
 
 ### 5.1 General Information and Contacts
 
-DockingPie is distributed under the LGPL. The source code is hosted on GitHub at:
+DockingPie is distributed under the **GPL-3.0 License**. 
+The source code is hosted on GitHub at: https://github.com/paiardin/DockingPie
 
 The DockingPie project is ongoing. For about it, please visit regularly its GitHub page and also our website: 
 Here is a list of the platforms on which we have tested DockingPie 1.0. We have made several efforts in order to make PyMod 3 as portable as possible. However, since there is a huge number of PyMOL builds around, there is a chance that your PyMOL will not support the plugin. If PyMod 3 is not running on your PyMOL, please let us know by sending information about your system and PyMOL version, so that we may add compatibility to that particular PyMOL build.
