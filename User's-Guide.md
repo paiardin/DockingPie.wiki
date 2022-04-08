@@ -1,6 +1,6 @@
 ## Download User's Guide
 
-Here you can download the PDF version with images: -- link al sito -- 
+Download the PDF version with images [here](https://github.com/paiardin/DockingPie/releases/download/Files_v1.0.0/DockingPie_User_Guide.pdf)
 
 ## 1. Introduction 
 
