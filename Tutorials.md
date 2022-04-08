@@ -40,7 +40,7 @@ Docking of two inhibitors in two different crystal structures of HIV-1 protease 
 
 ### Steps:
 
-  * Download tests folder [here](link to tests folder) 
+  * Download tests folder [here](https://github.com/paiardin/DockingPie/releases/download/Files_v1.0.0/tests.zip) 
   * [PyMOL workspace] - File - Open ... → Open all files in the directory "/tests/cross-docking_HIV/".
 
 OR 
@@ -71,7 +71,7 @@ Consensus Scoring analysis on two inhibitors docked in Aurora-A protein
 ### Steps:
 
 
-  * Download tests folder [here](link to tests folder) 
+  * Download tests folder [here](https://github.com/paiardin/DockingPie/releases/download/Files_v1.0.0/tests.zip) 
   * [PyMOL workspace] - File - Open ... → Open all files in the directory "/tests/consensus_docking/".
 
 OR 
