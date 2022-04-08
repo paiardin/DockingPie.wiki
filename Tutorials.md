@@ -68,6 +68,16 @@ OR
 
 ### Steps:
 
+
+  * Download tests folder [here](link to tests folder) 
+  * [PyMOL workspace] - File - Open ... → Open all files in the directory "/tests/consensus_docking/".
+
+OR 
+
+  * [PyMOL workspace] → File → Get PDB → Type "3uo4" and "3uoh"
+  * [PyMOL workspace] → Extract the co-crystallized ligands as objects "obj01" and "obj02"
+  * [PyMOL workspace] → Delete object "3uoh"
+
 * [PyMOL workspace] - File - Open 
 * Vina Tab → Receptors Tab → Import from PyMOL → check “3UO4” → Import 
 * Receptors tab → check All → Generate receptor → select “01_3uo4_Vina” → Set 
