@@ -63,7 +63,7 @@ OR
 
 ### Video Tutorial on Youtube: 
 
-[![video tutorial](https://user-images.githubusercontent.com/68196372/157636104-d00fb184-ac99-4a86-8529-6494a10c07b0.png)](https://www.youtube.com/watch?v=KlzilxrTaz4 "Click to see it on YouTube")
+[![video tutorial](https://user-images.githubusercontent.com/68196372/157636104-d00fb184-ac99-4a86-8529-6494a10c07b0.png)](https://youtu.be/6EQvMXRAgZ8 "Click to see it on YouTube")
 
 
 ### Steps:
