@@ -5,7 +5,7 @@ How to redock ADP in Aurora-A with RxDock.
 
 ### Video Tutorial on Youtube: 
 
-[![video tutorial](https://user-images.githubusercontent.com/68196372/157300175-6fabfd9b-e471-40c7-9a11-45af316c113a.png)](https://www.youtube.com/watch?v=KlzilxrTaz4 "Click to see it on YouTube")
+[![video tutorial](https://user-images.githubusercontent.com/68196372/157300175-6fabfd9b-e471-40c7-9a11-45af316c113a.png)](https://youtu.be/a5uLQFJWCj4 "Click to see it on YouTube")
 
 
 ### Steps:
@@ -35,7 +35,7 @@ Docking of two inhibitors in two different crystal structures of HIV-1 protease 
 
 ### Video Tutorial on Youtube: 
 
-[![video tutorial](https://user-images.githubusercontent.com/68196372/157636104-d00fb184-ac99-4a86-8529-6494a10c07b0.png)](https://www.youtube.com/watch?v=KlzilxrTaz4 "Click to see it on YouTube")
+[![video tutorial](https://user-images.githubusercontent.com/68196372/157636104-d00fb184-ac99-4a86-8529-6494a10c07b0.png)](https://youtu.be/bz-Sw3TY_6U "Click to see it on YouTube")
 
 
 ### Steps:
